@@ -1,7 +1,7 @@
 # Hanzo Runtime
 
 ## Overview
-Go module: github.com/luxfi/runtime
+Go module: lux.network/runtime
 
 ## Tech Stack
 - **Language**: Go

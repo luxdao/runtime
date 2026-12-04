@@ -14,11 +14,11 @@ import (
 	"sync"
 	"time"
 
-	"github.com/luxfi/ids"
-	"github.com/luxfi/metric"
-	validators "github.com/luxfi/validators"
-	"github.com/luxfi/vm/chains/atomic"
-	"github.com/luxfi/warp"
+	"lux.network/ids"
+	"lux.network/metric"
+	validators "lux.network/validators"
+	"lux.network/vm/chains/atomic"
+	"lux.network/warp"
 )
 
 // ValidatorState is an alias to validators.State for convenience
